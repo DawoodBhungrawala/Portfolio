@@ -22,7 +22,9 @@ a {
 button {
   font:inherit}
 ::selection {
-  background:#c0eddf}
+  background:#c0eddf;
+  color:#152b3c;
+  text-shadow:none}
 a:focus-visible,button:focus-visible,summary:focus-visible {
   outline:3px solid #00ad8e;
   outline-offset:5px}
